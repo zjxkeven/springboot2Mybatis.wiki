@@ -1,11 +1,11 @@
-当你使用最基本的mybatis，可以进行如下集成：
-1.application.properties文件
+# 当你使用最基本的mybatis，可以进行如下集成：
+## 1.application.properties文件
 `#Mybatis
 mybatis.type-aliases-package=com.flying.bean
 mybatis.config-locations=classpath:mybatis/mybatis-config.xml
 mybatis.mapper-locations=classpath:mybatis/mapper/*.xml`
 
-2.mybatis-config.xml代码如下：
+## 2.mybatis-config.xml代码如下：
 `<configuration>
     <typeAliases>
         <typeAlias alias="Integer" type="java.lang.Integer" />
@@ -16,8 +16,8 @@ mybatis.mapper-locations=classpath:mybatis/mapper/*.xml`
         <typeAlias alias="LinkedList" type="java.util.LinkedList" />
     </typeAliases>
 </configuration>`
-3.mapper类(名称与xml文件对应)
-xml代码如下：
+## 3.mapper类(名称与xml文件对应)
+### xml代码如下：
 `<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
 <mapper namespace="com.flying.mapper.TestMapper" >
@@ -52,6 +52,6 @@ xml代码如下：
     	DELETE FROM config
     </delete>
 </mapper>`
-4.Service层调用
+## 4.Service层调用
 `@Autowired
     private TextMapper testMapper;`
